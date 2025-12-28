@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "categoryId": 1,
+        "type": "single",
+        "questionText": "What is the capital of Gujarat?",
+        "options": [
+            "Ahmedabad",
+            "Gandhinagar",
+            "Surat",
+            "Vadodara"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 2,
+        "categoryId": 1,
+        "type": "single",
+        "questionText": "Which river is known as the 'Lifeline of Gujarat'?",
+        "options": [
+            "Tapi",
+            "Sabarmati",
+            "Narmada",
+            "Mahi"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 3,
+        "categoryId": 2,
+        "type": "single",
+        "questionText": "What is the national bird of India?",
+        "options": [
+            "Peacock",
+            "Parrot",
+            "Eagle",
+            "Pigeon"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 4,
+        "categoryId": 1,
+        "type": "single",
+        "questionText": "Who was the first Chief Minister of Gujarat?",
+        "options": [
+            "Chimanbhai Patel",
+            "Keshubhai Patel",
+            "Dr. Jivraj Mehta",
+            "Narendra Modi"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    }
+]
